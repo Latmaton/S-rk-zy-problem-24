@@ -1,6 +1,6 @@
 # On Problem 24 of Sárközy’s list
 
-**Yuchen Ding and Honghu Liu** · [Read the paper (PDF)](Ding-Liu-Sarkozy24.pdf)
+**Yuchen Ding and Honghu Liu** · [Read the paper (PDF)](Ding-Liu-Sarkozy24.pdf) · [ResearchGate](https://www.researchgate.net/publication/419268488_On_Problem_24_of_Sarkozy's_list)
 
 For an infinite set $\mathcal A$ of positive integers, let $d(\mathcal A,n)$ count the divisors of $n$ that belong to $\mathcal A$. In [Problem 24 of his 2001 list](https://doi.org/10.1023/A:1015236305093), Sárközy asked whether the sets of $n$ for which this count increases or decreases from $n$ to $n+1$ must both have positive lower asymptotic density.
 
